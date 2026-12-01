@@ -11,6 +11,8 @@ Questo progetto rappresenta una raccolta di risorse online per la festa di Natal
 
 Ecco un elenco delle principali risorse disponibili nel progetto:
 
+- [Volantino](https://raw.githubusercontent.com/oratoriotavernola/Festa-Natale/main/pdf/Volantino.pdf)
+
 - [Brochure](https://raw.githubusercontent.com/oratoriotavernola/Festa-Natale/main/pdf/Brochure.pdf)
 
 ## Licenza
